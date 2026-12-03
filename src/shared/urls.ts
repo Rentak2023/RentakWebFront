@@ -67,7 +67,7 @@ const URLS = {
   linkedin: "https://www.linkedin.com/company/rentak-app/",
   //Contact Info
   mailTo: "mailto:Info@rent-ak.com",
-  tel: "tel:+201500077777",
+  tel: "tel:+201111111541",
   address: `https://maps.app.goo.gl/B28qPdtzBoW9FCmv6`,
 };
 
