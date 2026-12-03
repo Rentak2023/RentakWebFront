@@ -82,7 +82,7 @@ async function Links() {
         {
           id: "tel",
           url: URLS.tel,
-          text: "(+20) 1500077777",
+          text: "(+20) 1111111541",
           icon: <PhoneIcon className="size-6" />,
         },
       ],
